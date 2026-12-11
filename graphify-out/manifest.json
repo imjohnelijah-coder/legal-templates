@@ -1,0 +1,140 @@
+{
+  "scripts/convert_docx.py": {
+    "mtime": 1796958581.5367887,
+    "seen": 1796958596.6893802,
+    "ast_hash": "f9efae0055daaf35d156f750242093cf",
+    "semantic_hash": ""
+  },
+  "scripts/fetch_templates.py": {
+    "mtime": 1796958581.5375412,
+    "seen": 1796958596.6893866,
+    "ast_hash": "4c8843881d79cc6eec7969fd6b6a7f17",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1796958581.5343611,
+    "seen": 1796958596.6893892,
+    "ast_hash": "03c6a45575779a89719190d075e9f4db",
+    "semantic_hash": ""
+  },
+  "scripts/requirements.txt": {
+    "mtime": 1796958581.5375412,
+    "seen": 1796958596.6893907,
+    "ast_hash": "0f59725cd3dacf1a6a6a1d66c81cb5e5",
+    "semantic_hash": ""
+  },
+  "templates/advisor-agreement/template.md": {
+    "mtime": 1796958581.53759,
+    "seen": 1796958596.6893919,
+    "ast_hash": "35327c3349f5f65f747e09d423f1f2dc",
+    "semantic_hash": ""
+  },
+  "templates/business-associate-agreement/README.md": {
+    "mtime": 1796958581.53759,
+    "seen": 1796958596.6893928,
+    "ast_hash": "f73e086b88367cc2aaeb1c71a09ddfcc",
+    "semantic_hash": ""
+  },
+  "templates/business-associate-agreement/template.md": {
+    "mtime": 1796958581.5376785,
+    "seen": 1796958596.6893942,
+    "ast_hash": "ac925c65023f64ff3462fed0176dc614",
+    "semantic_hash": ""
+  },
+  "templates/cookie-notice/README.md": {
+    "mtime": 1796958581.5376785,
+    "seen": 1796958596.6893954,
+    "ast_hash": "9be0a35f0d8029be129aa0c8586ae4e1",
+    "semantic_hash": ""
+  },
+  "templates/cookie-notice/template.md": {
+    "mtime": 1796958581.5377889,
+    "seen": 1796958596.6893961,
+    "ast_hash": "2fcaa46b7788b4e6cfe25927566f3a49",
+    "semantic_hash": ""
+  },
+  "templates/dpa-global/template.md": {
+    "mtime": 1796958581.5377889,
+    "seen": 1796958596.6893973,
+    "ast_hash": "46a5b15c67e6eaf048f01da6f4d53b0b",
+    "semantic_hash": ""
+  },
+  "templates/dpa-us/template.md": {
+    "mtime": 1796958581.5377889,
+    "seen": 1796958596.6893983,
+    "ast_hash": "68c9231441d1f49348fb174aa19aa46d",
+    "semantic_hash": ""
+  },
+  "templates/employee-offer-letter/template.md": {
+    "mtime": 1796958581.5377889,
+    "seen": 1796958596.6893995,
+    "ast_hash": "012939f1843654e04748c29bd34b635f",
+    "semantic_hash": ""
+  },
+  "templates/master-services-agreement/template.md": {
+    "mtime": 1796958581.5377889,
+    "seen": 1796958596.6894007,
+    "ast_hash": "fc21c23b3baaf187da7bc0d5439ea856",
+    "semantic_hash": ""
+  },
+  "templates/mutual-nda/README.md": {
+    "mtime": 1796958581.5377889,
+    "seen": 1796958596.6894019,
+    "ast_hash": "f77c393437e4412a3c2220998b38609d",
+    "semantic_hash": ""
+  },
+  "templates/mutual-nda/template.md": {
+    "mtime": 1796958581.5383313,
+    "seen": 1796958596.6894028,
+    "ast_hash": "7d8ad5e5164756f23c5cf13e25fce060",
+    "semantic_hash": ""
+  },
+  "templates/one-way-nda/README.md": {
+    "mtime": 1796958581.5383313,
+    "seen": 1796958596.6894035,
+    "ast_hash": "e31ce31e52645c9bb4c80e3326a39a1c",
+    "semantic_hash": ""
+  },
+  "templates/one-way-nda/template.md": {
+    "mtime": 1796958581.5384388,
+    "seen": 1796958596.6894047,
+    "ast_hash": "aabea38dc62f6c7ebe19db2f6bc7cfbe",
+    "semantic_hash": ""
+  },
+  "templates/privacy-policy-gdpr/README.md": {
+    "mtime": 1796958581.5384388,
+    "seen": 1796958596.6894057,
+    "ast_hash": "c37c9a6e91cc3f0abc25ab0925845321",
+    "semantic_hash": ""
+  },
+  "templates/privacy-policy-gdpr/template.md": {
+    "mtime": 1796958581.5385244,
+    "seen": 1796958596.6894066,
+    "ast_hash": "30ac976b0cbc1ab37f8e36c2ccd61084",
+    "semantic_hash": ""
+  },
+  "templates/privacy-policy-us/README.md": {
+    "mtime": 1796958581.5385244,
+    "seen": 1796958596.6894078,
+    "ast_hash": "9f3f87791e7b02953298b4d0a22e903b",
+    "semantic_hash": ""
+  },
+  "templates/privacy-policy-us/template.md": {
+    "mtime": 1796958581.538708,
+    "seen": 1796958596.6894088,
+    "ast_hash": "91d2105a25c8a569712d741b5193cbb5",
+    "semantic_hash": ""
+  },
+  "templates/terms-of-use/README.md": {
+    "mtime": 1796958581.538708,
+    "seen": 1796958596.6894097,
+    "ast_hash": "11d9009a462bdbe49870f2ebc17511c5",
+    "semantic_hash": ""
+  },
+  "templates/terms-of-use/template.md": {
+    "mtime": 1796958581.5388753,
+    "seen": 1796958596.6894112,
+    "ast_hash": "f8de2d156a5b658852e20a0ba10729fa",
+    "semantic_hash": ""
+  }
+}
